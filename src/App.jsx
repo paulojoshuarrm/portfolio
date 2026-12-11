@@ -1,4 +1,5 @@
 import { Github, Linkedin, Mail, Phone, ArrowUpRight, MapPin, FileText, ShieldCheck, Bot, Database, Boxes } from 'lucide-react'
+import { ShaderBackground } from './components/ShaderBackground'
 
 const PROJECTS = [
   {
@@ -178,9 +179,11 @@ export default function App() {
 
       {/* HERO */}
       <section id="top" className="relative overflow-hidden">
-        <div className="pointer-events-none absolute -top-40 right-0 h-[480px] w-[480px] rounded-full bg-accent/10 blur-3xl" />
-        <div className="pointer-events-none absolute top-20 -left-40 h-[420px] w-[420px] rounded-full bg-accent2/10 blur-3xl" />
-        <div className="mx-auto max-w-6xl px-6 py-24">
+        <ShaderBackground className="pointer-events-none absolute inset-0 h-full w-full opacity-90" />
+        {/* overlay para legibilidade do texto */}
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-ink/30 via-ink/55 to-ink" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-ink/70 via-ink/20 to-transparent" />
+        <div className="relative z-10 mx-auto max-w-6xl px-6 py-24">
           <p className="mb-4 flex items-center gap-2 text-sm text-slate-400"><MapPin size={15} /> Brasília, DF · Brasil</p>
           <h1 className="max-w-4xl font-display text-5xl leading-[1.05] text-white md:text-6xl">
             Engenheiro de Software <span className="text-accent">Full-Stack</span>, Tech Lead &amp; <span className="italic">Segurança</span>.
