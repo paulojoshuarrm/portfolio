@@ -2,16 +2,10 @@ import { Github, Linkedin, Mail, Phone, ArrowUpRight, MapPin, FileText, ShieldCh
 
 const PROJECTS = [
   {
-    slug: 'fundacoes', tag: 'Governo · Transparência',
+    slug: 'fundacoes', tag: 'Governo · Dados Públicos',
     title: 'Observatório Nacional das Fundações Partidárias',
     desc: 'Portal de transparência que reúne e compara, em um só lugar, os dados do Fundo Partidário de 15 fundações. Front-end em React + Vite com geração estática (SSG).',
-    url: 'https://fundacoes.akza.tech', stack: ['React', 'Vite', 'SSG'],
-  },
-  {
-    slug: 'mangabeira', tag: 'Governo · Transparência',
-    title: 'Portal da Transparência — Fundação João Mangabeira',
-    desc: 'Plataforma pública de transparência institucional (gestão, financeiro, pessoas e programas) com navegação clara e acessível.',
-    url: 'https://dadosfjmangabeira.com.br', stack: ['React', 'Vite', 'shadcn/ui'],
+    url: 'https://fundacoespartidarias.com.br', stack: ['React', 'Vite', 'SSG'],
   },
   {
     slug: 'coffito', tag: 'Órgão Federal · Segurança',
@@ -20,10 +14,16 @@ const PROJECTS = [
     url: 'https://ouvidoriacoffito.com.br', stack: ['React', 'Supabase', 'LGPD'],
   },
   {
-    slug: 'david', tag: 'Saúde',
-    title: 'Dr. David Barreira — Reprodução Humana',
-    desc: 'Site premium para especialista em reprodução humana assistida, com CMS de blog próprio e captação de leads. Front SSG + back-end Express/MySQL.',
-    url: 'https://david.akza.tech', stack: ['React', 'SSG', 'Express', 'MySQL'],
+    slug: 'mangabeira', tag: 'Governo · Transparência',
+    title: 'Portal da Transparência — Fundação João Mangabeira',
+    desc: 'Plataforma pública de transparência institucional (gestão, financeiro, pessoas e programas) com navegação clara e acessível.',
+    url: 'https://dadosfjmangabeira.com.br', stack: ['React', 'Vite', 'shadcn/ui'],
+  },
+  {
+    slug: 'circuito', tag: 'Evento · Governo (GDF)',
+    title: 'Circuito Brasiliense da Mulher',
+    desc: 'Site do evento de corrida feminina (ICONS + Secretaria da Justiça/GDF): percurso, modalidades, regulamento e inscrições, com formulário próprio em Express/MySQL.',
+    url: 'https://circuitobrasiliensemulher.com.br', stack: ['React', 'Vite', 'Express'],
   },
   {
     slug: 'advance', tag: 'Financeiro',
@@ -32,10 +32,64 @@ const PROJECTS = [
     url: 'https://advanceprecatorios.com.br', stack: ['React 19', 'Vite', 'Supabase'],
   },
   {
+    slug: 'referencia', tag: 'Financeiro · Imóveis',
+    title: 'Referência Capital',
+    desc: 'Landing de investimento inteligente em imóveis no Brasil, com simulação de ganhos e captação de leads qualificados.',
+    url: 'https://referenciacapital.com.br', stack: ['React', 'Vite'],
+  },
+  {
+    slug: 'david', tag: 'Saúde',
+    title: 'Dr. David Barreira — Reprodução Humana',
+    desc: 'Site premium para especialista em reprodução humana assistida, com CMS de blog próprio e captação de leads. Front SSG + back-end Express/MySQL.',
+    url: 'https://david.akza.tech', stack: ['React', 'SSG', 'Express', 'MySQL'],
+  },
+  {
+    slug: 'sense', tag: 'Saúde · Home Care',
+    title: 'Sense Cuidados',
+    desc: 'Site de cuidados para a terceira idade (home care), com páginas de serviços, diferenciais e captação de contato.',
+    url: 'https://sensecuidados.com.br', stack: ['WordPress', 'Web'],
+  },
+  {
     slug: 'nobre', tag: 'Jurídico',
     title: 'Nobre & Nobre Advogados',
     desc: 'Site de advocacia empresarial com identidade editorial sofisticada e blog headless em WordPress, com painel simplificado para a cliente.',
     url: 'https://nobreenobreadvogados.com.br', stack: ['React', 'Vite', 'WordPress headless'],
+  },
+  {
+    slug: 'alencar', tag: 'Jurídico',
+    title: 'Alencar Advocacia',
+    desc: 'Site editorial sofisticado para advocacia tributária, civil e administrativa, com abertura animada e seções de áreas de atuação.',
+    url: 'https://advalencar.com', stack: ['React', 'Vite', 'Animações'],
+  },
+  {
+    slug: 'cadastral', tag: 'Contabilidade · B2B',
+    title: 'Cadastral Digital',
+    desc: 'Site institucional premium para contabilidade e assessoria tributária (30 anos de mercado), com identidade nova. Front React/Vite + API Express/MySQL.',
+    url: 'https://cadastraldigital.com.br', stack: ['React', 'Vite', 'Express', 'MySQL'],
+  },
+  {
+    slug: 'tecnogame', tag: 'Evento · Games',
+    title: 'Brasília Tecnogame',
+    desc: 'Site da maior feira gamer do DF, com identidade neon, recap de edições, competições, números do evento e galeria.',
+    url: 'https://brasiliatecnogame.com.br', stack: ['React', 'Vite'],
+  },
+  {
+    slug: 'gamevisao', tag: 'Educação · Tech',
+    title: 'Game Visão do Futuro',
+    desc: 'Plataforma/landing de projeto de educação, tecnologia e oportunidade para jovens, com área de inscrição. Construída em Next.js + Supabase.',
+    url: 'https://gamevisaodofuturo.com.br', stack: ['Next.js', 'Supabase'],
+  },
+  {
+    slug: 'union', tag: 'Audiovisual · Marca',
+    title: 'Union Publi',
+    desc: 'Site de produtora audiovisual e direção criativa, com portfólio de projetos, galeria e captação de orçamento.',
+    url: 'https://union.akza.tech', stack: ['React', 'Vite'],
+  },
+  {
+    slug: 'akza', tag: 'Institucional',
+    title: 'AKZA — Produtora & Agência',
+    desc: 'Site institucional com portfólio de vídeos e projetos, galeria de bastidores e integração com WhatsApp e tráfego pago.',
+    url: 'https://akza.tech', stack: ['React', 'Vite', 'SEO'],
   },
   {
     slug: 'fred', tag: 'Político',
@@ -44,10 +98,10 @@ const PROJECTS = [
     url: 'https://fredlinhares.com', stack: ['React', 'Vite', 'Performance'],
   },
   {
-    slug: 'akza', tag: 'Institucional',
-    title: 'AKZA — Produtora & Agência',
-    desc: 'Site institucional com portfólio de vídeos e projetos, galeria de bastidores e integração com WhatsApp e tráfego pago.',
-    url: 'https://akza.tech', stack: ['React', 'Vite', 'SEO'],
+    slug: 'bethlira', tag: 'Infoproduto · Internacional',
+    title: 'Beth Lira — Página de Vendas',
+    desc: 'Página de vendas internacional (mercado francófono) para workshop de estilismo de sobrancelhas, focada em conversão e captação.',
+    url: 'https://bethlira.com.br', stack: ['React', 'Vite'],
   },
 ]
 
