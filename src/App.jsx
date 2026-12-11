@@ -103,6 +103,48 @@ const PROJECTS = [
     desc: 'Página de vendas internacional (mercado francófono) para workshop de estilismo de sobrancelhas, focada em conversão e captação.',
     url: 'https://bethlira.com.br', stack: ['React', 'Vite'],
   },
+  {
+    slug: 'podemos', tag: 'Governo · Transparência',
+    title: 'Portal da Transparência — Fundação Juntos Podemos',
+    desc: 'Portal de transparência de fundação partidária: gestão institucional, aplicação de recursos e programas de educação e pesquisa, com dados públicos.',
+    url: 'https://dadosfundacaopodemos.org.br', stack: ['React', 'Vite', 'SSG'],
+  },
+  {
+    slug: 'iecap', tag: 'Terceiro Setor · Ouvidoria',
+    title: 'IECAP — Portal de Ouvidoria',
+    desc: 'Canal seguro e confidencial de ouvidoria para ONG de transformação social: denúncias anônimas, sugestões e elogios, com cadastro e acompanhamento.',
+    url: 'https://iecap.assessoriaakza.com.br', stack: ['React', 'Vite'],
+  },
+  {
+    slug: 'costaneto', tag: 'Político',
+    title: 'Costa Neto 1516 — Deputado Federal',
+    desc: 'Site de campanha para figura pública (MDB-DF): propostas, história, galeria e materiais, com captação via WhatsApp e alto desempenho.',
+    url: 'https://costanetodf.com.br', stack: ['React', 'Vite', 'SSG'],
+  },
+  {
+    slug: 'adriana', tag: 'Saúde',
+    title: 'Adriana Mello — Nutrição Feminina',
+    desc: 'Site editorial para nutricionista especialista em saúde da mulher, com identidade acolhedora, áreas de atuação e agendamento de consulta.',
+    url: 'https://adriana.akza.tech', stack: ['React', 'Vite'],
+  },
+  {
+    slug: 'almma', tag: 'Imobiliário · Marca',
+    title: 'ALMMA — Curadoria Imobiliária',
+    desc: 'Experiência web de manual de marca (brandbook) para curadoria imobiliária de alto padrão, com navegação editorial por manifesto, identidade e aplicações.',
+    url: 'https://almma.akza.tech', stack: ['React', 'Vite'],
+  },
+  {
+    slug: 'apps', tag: 'Produto · SaaS',
+    title: 'Akza Apps — Suíte de Ferramentas',
+    desc: 'Landing e conta unificada da suíte de produtos SaaS da Akza (Estúdio de Roteiros, Prompter e outros), com planos, assinatura e área do cliente.',
+    url: 'https://apps.akza.tech', stack: ['React', 'Node', 'SaaS'],
+  },
+  {
+    slug: 'akzaforms', tag: 'Plataforma · Forms',
+    title: 'Diagnóstico Estratégico Akza',
+    desc: 'Plataforma de diagnóstico e geração de propostas: formulário guiado que qualifica a empresa e monta soluções sob medida, com painel administrativo.',
+    url: 'https://forms.assessoriaakza.com.br', stack: ['React', 'Vite', 'Supabase'],
+  },
 ]
 
 const HIGHLIGHTS = [
