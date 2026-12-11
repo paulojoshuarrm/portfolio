@@ -1,0 +1,50 @@
+# Paulo Joshua Rodrigues Ribeiro Matias
+
+> Engenheiro de Software Full-Stack, Tech Lead e profissional de Segurança da Informação, baseado em Brasília-DF (Brasil). Cerca de 6 anos construindo e operando aplicações web de ponta a ponta — do front-end (React/Vite) ao back-end (Node/NestJS, PHP), banco de dados, infraestrutura Linux, IA generativa e segurança. Já entregou dezenas de produtos em produção para governo, empresas e terceiro setor.
+
+## Sobre
+
+- **Nome:** Paulo Joshua Rodrigues Ribeiro Matias
+- **Cargos/atuação:** Engenheiro de Software Full-Stack, Tech Lead, Segurança da Informação; Fundador & Tech Lead da Akza; já atuou como Gerente de TI na SECTI (Secretaria de Estado de Ciência, Tecnologia e Inovação, 2024–2025).
+- **Localização:** Brasília, DF, Brasil
+- **Idiomas:** Português (nativo), Inglês (avançado/fluente)
+
+## Competências
+
+- **Front-end:** React, React Native, TypeScript, Vite, Tailwind CSS, shadcn/ui, SSG
+- **Back-end:** Node.js, NestJS, Express, Prisma, PHP 8, Django, APIs REST, Webhooks, JWT
+- **Dados & Infra:** PostgreSQL, MySQL, Supabase, Linux, Docker, Nginx, PM2, Cloudflare
+- **IA:** Agentes autônomos, Model Context Protocol (MCP), integração Gemini/Claude/OpenAI, prompt engineering
+- **Segurança:** OWASP Top 10, pentest web, hardening, resposta a incidentes, LGPD
+
+## Projetos em produção
+
+- [Observatório Nacional das Fundações Partidárias](https://fundacoespartidarias.com.br): portal de transparência de dados do Fundo Partidário (React + Vite + SSG).
+- [COFFITO — Ambiente Seguro / Ouvidoria](https://ouvidoriacoffito.com.br): portal de denúncias de conselho federal, com canal anônimo e LGPD.
+- [Portal da Transparência — Fundação João Mangabeira](https://dadosfjmangabeira.com.br): plataforma pública de transparência institucional.
+- [Portal da Transparência — Fundação Juntos Podemos](https://dadosfundacaopodemos.org.br): transparência de fundação partidária.
+- [IECAP — Portal de Ouvidoria](https://iecap.assessoriaakza.com.br): canal de ouvidoria de ONG de transformação social.
+- [Circuito Brasiliense da Mulher](https://circuitobrasiliensemulher.com.br): site de evento de corrida feminina (ICONS + GDF).
+- [Advance Precatórios](https://advanceprecatorios.com.br): plataforma de compra de precatórios (React 19 + Vite + Supabase).
+- [Referência Capital](https://referenciacapital.com.br): landing de investimento em imóveis.
+- [Dr. David Barreira — Reprodução Humana](https://david.akza.tech): site premium de saúde com CMS de blog.
+- [Sense Cuidados](https://sensecuidados.com.br): site de home care para a terceira idade.
+- [Nobre & Nobre Advogados](https://nobreenobreadvogados.com.br): site de advocacia empresarial com blog headless.
+- [Alencar Advocacia](https://advalencar.com): site editorial de advocacia tributária/civil/administrativa.
+- [Cadastral Digital](https://cadastraldigital.com.br): site institucional de contabilidade e assessoria tributária.
+- [Brasília Tecnogame](https://brasiliatecnogame.com.br): site da maior feira gamer do DF.
+- [Game Visão do Futuro](https://gamevisaodofuturo.com.br): plataforma de educação e tecnologia (Next.js + Supabase).
+- [Union Publi](https://union.akza.tech): site de produtora audiovisual e direção criativa.
+- [AKZA](https://akza.tech): site institucional de produtora/agência.
+- [Costa Neto 1516 — Deputado Federal](https://costanetodf.com.br): site de campanha política.
+- [Fred Linhares — Deputado Federal](https://fredlinhares.com): landing page de alta concorrência.
+- [Adriana Mello — Nutrição Feminina](https://adriana.akza.tech): site editorial de nutricionista.
+- [Beth Lira — Página de Vendas](https://bethlira.com.br): página de vendas internacional (mercado francófono).
+- [Akza Apps — Suíte de Ferramentas](https://apps.akza.tech): suíte de produtos SaaS (Estúdio de Roteiros, Prompter).
+- [Diagnóstico Estratégico Akza](https://forms.assessoriaakza.com.br): plataforma de diagnóstico e geração de propostas.
+
+## Contato
+
+- **E-mail:** paulojoshuarrm@gmail.com
+- **GitHub:** https://github.com/paulojoshuarrm
+- **LinkedIn:** https://www.linkedin.com/in/paulo-joshua-rodrigues-ribeiro-matias-4ab7a41b0/
