@@ -121,7 +121,7 @@ export default function App() {
             <a key={p.slug} href={p.url} target="_blank" rel="noreferrer"
                className="group overflow-hidden rounded-2xl border border-line bg-panel card-shadow transition hover:-translate-y-1 hover:border-slate-600">
               <div className="relative aspect-[16/10] overflow-hidden border-b border-line">
-                <img src={`./shots/${p.slug}.png`} alt={p.title}
+                <img src={`./shots/${p.slug}.jpg`} alt={p.title}
                      className="h-full w-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy" />
                 <span className="absolute left-3 top-3 rounded-full bg-ink/80 px-3 py-1 text-xs text-slate-200 backdrop-blur">{p.tag}</span>
               </div>
