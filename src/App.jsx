@@ -128,12 +128,6 @@ const PROJECTS = [
     url: 'https://adriana.akza.tech', stack: ['React', 'Vite'],
   },
   {
-    slug: 'almma', tag: 'Imobiliário · Marca',
-    title: 'ALMMA — Curadoria Imobiliária',
-    desc: 'Experiência web de manual de marca (brandbook) para curadoria imobiliária de alto padrão, com navegação editorial por manifesto, identidade e aplicações.',
-    url: 'https://almma.akza.tech', stack: ['React', 'Vite'],
-  },
-  {
     slug: 'apps', tag: 'Produto · SaaS',
     title: 'Akza Apps — Suíte de Ferramentas',
     desc: 'Landing e conta unificada da suíte de produtos SaaS da Akza (Estúdio de Roteiros, Prompter e outros), com planos, assinatura e área do cliente.',
